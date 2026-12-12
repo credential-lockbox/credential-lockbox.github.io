@@ -1,0 +1,40 @@
+name: Website problem
+description: "Something wrong on the website: a broken link, a mistake, or a page that doesn't display right"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is for the website (credential-lockbox.github.io) only. A problem with the scripts or the agent's side goes to [credential-lockbox/credential-lockbox](https://github.com/credential-lockbox/credential-lockbox/issues/new/choose), and one with the app to [credential-lockbox/credential-lockbox-muse](https://github.com/credential-lockbox/credential-lockbox-muse/issues/new/choose).
+
+        A security problem is never reported in a public issue: see [SECURITY.md](https://github.com/credential-lockbox/.github/blob/main/SECURITY.md#reporting-a-problem).
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The address of the page, with the part after a # if there is one.
+      placeholder: "https://credential-lockbox.github.io/"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong
+      description: A broken link (which one), a mistake (quote it), or what doesn't display right.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What it should be
+      description: The right link or wording, if you know it.
+    validations:
+      required: false
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      description: Only for a display problem.
+      placeholder: "Firefox 140 on Windows 11, Safari on an iPhone"
+    validations:
+      required: false
